@@ -1,2 +1,89 @@
-# Retail_Sales_Intelligence
-End-to-end retail sales analytics project using Power BI, data cleaning, data modelling, DAX, and business intelligence.
+# Retail Sales Intelligence System
+
+An end-to-end business intelligence portfolio project using a synthetic 2025 retail dataset and Microsoft Power BI.
+
+## Project overview
+
+This project transforms retail transaction data into an interactive dashboard for examining revenue, profit, products, customer segments, regional performance and monthly sales trends.
+
+The workflow documented in this repository includes:
+- Data import and quality profiling in Power Query
+- Validation checks for missing/error values, quantities and discount rates
+- Data modelling with a dedicated date table and one-to-many relationships
+- DAX measures for revenue, profit, distinct orders and profit margin
+- A Power BI dashboard with three KPI cards, five analytical charts and three slicers
+- Business findings, recommendations and limitations
+
+## Dataset
+
+The synthetic workbook contains:
+
+| Table | Rows | Purpose |
+|---|---:|---|
+| Sales | 1,200 | Transaction-level sales data |
+| Products | 10 | Product attributes and costs |
+| Customers | 80 | Customer details and segments |
+| Targets | 48 | Monthly revenue targets by region |
+
+The reporting period is January–December 2025. `SalesAmount` is net of discount; `TotalCost` is the associated product cost.
+
+## Dashboard
+
+The report contains three KPI cards:
+- Total Revenue
+- Total Profit
+- Profit Margin %
+
+It also contains five charts:
+1. Revenue by Customer Segment
+2. Monthly Revenue Trend
+3. Total Revenue by Region
+4. Revenue by Product
+5. Total Profit by Region
+
+Interactive slicers allow users to filter by Segment, Region and Date.
+
+## Full-year headline results
+
+| KPI | Result |
+|---|---:|
+| Total Revenue | $997,532.50 |
+| Total Profit | $298,715.00 |
+| Profit Margin | 29.95% |
+
+Key observations in the report include Small Business as the highest-revenue customer segment, Laptop as the leading product by revenue, and Rift Valley as the leading region for revenue and profit.
+
+## Data quality and preparation
+
+The project report documents checks for:
+- Power Query column quality (valid, error and empty values)
+- Negative quantities
+- Negative discount rates
+- Discount rates greater than 20%
+- CustomerID and ProductID uniqueness
+
+No anomalies were found in the specific checks documented. The work was therefore primarily validation rather than corrective cleaning; temporary filters were removed and the complete dataset was retained.
+
+## Tools and techniques
+
+- Microsoft Power BI Desktop
+- Power Query
+- DAX
+- Microsoft Excel
+
+## Repository contents
+
+- `Report/` — detailed project report
+- `PowerBI/` — Power BI report file (PBIX)
+- `Dataset/` — synthetic source workbook
+- `Screenshots/` — dashboard evidence
+
+## Limitations and next steps
+
+The data is synthetic and does not represent a real company. The current dashboard focuses on descriptive sales and profit analysis. The Targets table has been imported and related to the date table, but a full actual-versus-target analysis, especially by region, remains future work. A shared Region dimension and additional measures are recommended before building those comparisons.
+
+Further development could include average order value, order volume, customer retention, product-level profitability, SQL analysis and Python-based exploration.
+
+## Project report
+
+The detailed report covers the methodology, data-quality findings, model relationships, DAX measures, visualizations, business insights and recommendations. It will be added to the `Report/` folder.
