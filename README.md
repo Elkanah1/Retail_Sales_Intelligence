@@ -73,9 +73,12 @@ No anomalies were found in the specific checks documented. The work was therefor
 
 ## Repository contents
 
-- [Project report (Markdown)](Report/Retail_Sales_Intelligence_Project_Report.md)
+- `README.md` — project overview and documentation
+- `Retail_Sales_Intelligence.pbix` — editable Power BI report file
+- `Retail Sales Intelligence Project Report.docx` — detailed Word report
+- [Project report (Markdown)](Report/Retail_Sales_Intelligence_Project_Report.md) — readable report version
 
-The editable Word report, Power BI PBIX file, synthetic source workbook and dashboard screenshots are intended as additional project assets and can be added to this repository as they are uploaded.
+The synthetic source workbook and dashboard screenshots are the remaining project assets to add.
 
 ## Limitations and next steps
 
