@@ -75,10 +75,11 @@ No anomalies were found in the specific checks documented. The work was therefor
 
 - `README.md` — project overview and documentation
 - `Retail_Sales_Intelligence.pbix` — editable Power BI report file
+- `Retail_Sales_Intelligence_Dataset.xlsx` — synthetic source workbook
 - `Retail Sales Intelligence Project Report.docx` — detailed Word report
 - [Project report (Markdown)](Report/Retail_Sales_Intelligence_Project_Report.md) — readable report version
 
-The synthetic source workbook and dashboard screenshots are the remaining project assets to add.
+The source dataset, Power BI file and Word report have been uploaded. Dashboard screenshots can be added as visual evidence.
 
 ## Limitations and next steps
 
