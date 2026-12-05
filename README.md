@@ -88,3 +88,24 @@ The source dataset, Power BI file, Word report and dashboard screenshot have bee
 The data is synthetic and does not represent a real company. The current dashboard focuses on descriptive sales and profit analysis. The Targets table has been imported and related to the date table, but a full actual-versus-target analysis, especially by region, remains future work. A shared Region dimension and additional measures are recommended before building those comparisons.
 
 Further development could include average order value, order volume, customer retention, product-level profitability, SQL analysis and Python-based exploration.
+
+## Other projects in this GitHub portfolio
+
+### SQL projects and exercises
+- [SQL Project 1](https://github.com/Elkanah1/SQL_Project1)
+- [SQL Project 2](https://github.com/Elkanah1/SQL_Project2)
+- [SQL Project 3](https://github.com/Elkanah1/SQL_Project3)
+- [SQL Project 4](https://github.com/Elkanah1/SQL_Project4)
+- [SQL duplicate-record exercise 1](https://github.com/Elkanah1/Query1)
+- [SQL duplicate-record exercise 2](https://github.com/Elkanah1/Query2)
+- [SQL library-management queries](https://github.com/Elkanah1/Queries)
+- [SQL and Tableau documentation archive](https://github.com/Elkanah1/SQL_Tablea_Docs)
+
+### Tableau projects
+- [Tableau Project 1](https://github.com/Elkanah1/Tableau_Project1)
+- [Tableau Project 2](https://github.com/Elkanah1/Tableau_Project2)
+- [Tableau Project 3](https://github.com/Elkanah1/Tableau_Project3)
+
+### Other technical work
+- [Combined SQL and Tableau Project 1 archive](https://github.com/Elkanah1/PROJECT1)
+- [Accident Investigation OWL Ontology](https://github.com/Elkanah1/ONTO)
