@@ -73,17 +73,12 @@ No anomalies were found in the specific checks documented. The work was therefor
 
 ## Repository contents
 
-- `Report/` — detailed project report
-- `PowerBI/` — Power BI report file (PBIX)
-- `Dataset/` — synthetic source workbook
-- `Screenshots/` — dashboard evidence
+- [Project report (Markdown)](Report/Retail_Sales_Intelligence_Project_Report.md)
+
+The editable Word report, Power BI PBIX file, synthetic source workbook and dashboard screenshots are intended as additional project assets and can be added to this repository as they are uploaded.
 
 ## Limitations and next steps
 
 The data is synthetic and does not represent a real company. The current dashboard focuses on descriptive sales and profit analysis. The Targets table has been imported and related to the date table, but a full actual-versus-target analysis, especially by region, remains future work. A shared Region dimension and additional measures are recommended before building those comparisons.
 
 Further development could include average order value, order volume, customer retention, product-level profitability, SQL analysis and Python-based exploration.
-
-## Project report
-
-The detailed report covers the methodology, data-quality findings, model relationships, DAX measures, visualizations, business insights and recommendations. It will be added to the `Report/` folder.
