@@ -43,6 +43,8 @@ It also contains five charts:
 
 Interactive slicers allow users to filter by Segment, Region and Date.
 
+![Retail Sales Intelligence Power BI dashboard](Screenshots/Retail_Sales_Intelligence_Dashboard.png)
+
 ## Full-year headline results
 
 | KPI | Result |
@@ -79,7 +81,7 @@ No anomalies were found in the specific checks documented. The work was therefor
 - `Retail Sales Intelligence Project Report.docx` — detailed Word report
 - [Project report (Markdown)](Report/Retail_Sales_Intelligence_Project_Report.md) — readable report version
 
-The source dataset, Power BI file and Word report have been uploaded. Dashboard screenshots can be added as visual evidence.
+The source dataset, Power BI file, Word report and dashboard screenshot have been uploaded.
 
 ## Limitations and next steps
 
