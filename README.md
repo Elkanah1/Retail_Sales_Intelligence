@@ -25,7 +25,7 @@ The synthetic workbook contains:
 | Customers | 80 | Customer details and segments |
 | Targets | 48 | Monthly revenue targets by region |
 
-The reporting period is January–December 2025. `SalesAmount` is net of discount; `TotalCost` is the associated product cost.
+The reporting period is January–December 2025. `SalesAmount` is net of discount; `TotalCost` is the associated product cost. The source data does not specify a currency, so monetary figures are shown without a currency symbol.
 
 ## Dashboard
 
@@ -49,8 +49,8 @@ Interactive slicers allow users to filter by Segment, Region and Date.
 
 | KPI | Result |
 |---|---:|
-| Total Revenue | $997,532.50 |
-| Total Profit | $298,715.00 |
+| Total Revenue | 997,532.50 |
+| Total Profit | 298,715.00 |
 | Profit Margin | 29.95% |
 
 Key observations in the report include Small Business as the highest-revenue customer segment, Laptop as the leading product by revenue, and Rift Valley as the leading region for revenue and profit.
