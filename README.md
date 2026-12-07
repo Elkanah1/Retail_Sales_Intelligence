@@ -87,7 +87,7 @@ The source dataset, Power BI file, Word report and dashboard screenshot have bee
 
 The data is synthetic and does not represent a real company. The current dashboard focuses on descriptive sales and profit analysis. The Targets table has been imported and related to the date table, but a full actual-versus-target analysis, especially by region, remains future work. A shared Region dimension and additional measures are recommended before building those comparisons.
 
-Further development could include average order value, order volume, customer retention, product-level profitability, SQL analysis and Python-based exploration.
+Further development could include average order value, order volume, customer retention and product-level profitability. The repository now also includes a Python exploratory-analysis companion using the same synthetic 2025 retail dataset: [Project 3 — Python Data Analytics](Project_3_Python_Data_Analytics/README.md).
 
 ## Other projects in this GitHub portfolio
 
