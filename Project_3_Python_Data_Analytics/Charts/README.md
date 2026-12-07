@@ -1,0 +1,1 @@
+This folder contains eight visualizations generated during the Python retail sales analysis, covering monthly revenue, regional performance, customer segments, product performance, sales targets, discounts, and customer revenue contribution.
