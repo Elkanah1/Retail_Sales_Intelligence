@@ -44,10 +44,10 @@ The dataset is synthetic and intended for training and portfolio demonstration. 
 
 ## Repository contents
 
-- Retail_Sales_Analysis.ipynb — reproducible Jupyter notebook
+- Retail_Sales_Analysis_Polished.ipynb — polished, reproducible Jupyter notebook
 - Data/ — customers.csv, products.csv, sales.csv, targets.csv
-- Charts/ — eight exported visualizations
-- Reports/Project_3_Python_Data_Analytics_Report.docx — detailed Word report
+- Charts/ — eight exported visualizations (to be added)
+- Project_3_Python_Data_Analytics_Report.docx — detailed Word report
 - requirements.txt — tested package versions
 
 ## Run the notebook
