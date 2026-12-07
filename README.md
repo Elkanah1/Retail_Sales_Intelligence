@@ -102,7 +102,7 @@ Further development could include average order value, order volume, customer re
 - [SQL and Tableau documentation archive](https://github.com/Elkanah1/SQL_Tablea_Docs)
 
 ### Tableau projects
-- [Tableau Project 1](https://github.com/Elkanah1/Tableau_Project1)
+- Tableau Project 1 archive: included in the [combined SQL and Tableau Project 1 archive](https://github.com/Elkanah1/PROJECT1).
 - [Tableau Project 2](https://github.com/Elkanah1/Tableau_Project2)
 - [Tableau Project 3](https://github.com/Elkanah1/Tableau_Project3)
 
