@@ -42,17 +42,52 @@ The dataset is synthetic and intended for training and portfolio demonstration. 
 - Aggregate margin declined across observed discount bands from 33.37% at 0% to 17.02% at 20%; this is descriptive association, not causation.
 - The top 10 customers contributed 22.17% of total revenue.
 
-## Repository contents
+## Project files
 
-- Retail_Sales_Analysis_Polished.ipynb — polished, reproducible Jupyter notebook
-- Data/ — customers.csv, products.csv, sales.csv, targets.csv
-- Charts/ — eight exported PNG visualizations
-- Project_3_Python_Data_Analytics_Report.docx — detailed Word report
-- requirements.txt — tested package versions
+| Resource | Description |
+|---|---|
+| [Jupyter Notebook](Retail_Sales_Analysis_Polished.ipynb) | Polished, reproducible Python analysis with retained outputs |
+| [Word report](Project_3_Python_Data_Analytics_Report.docx) | Detailed written report with eight figures |
+| [Source datasets](Data/) | customers.csv, products.csv, sales.csv and targets.csv |
+| [Charts gallery](Charts/) | Eight exported PNG visualizations |
+| [requirements.txt](requirements.txt) | Python package dependencies |
+
+## Charts gallery
+
+The notebook contains the analysis outputs, and the individual PNGs are available below for quick review.
+
+<details>
+<summary>View all eight Python visualizations</summary>
+
+### 1. Monthly revenue trend
+![Monthly revenue trend](Charts/01_monthly_revenue_trend.png)
+
+### 2. Revenue by region
+![Revenue by region](Charts/02_revenue_by_region.png)
+
+### 3. Revenue by customer segment
+![Revenue by customer segment](Charts/03_revenue_by_customer_segment.png)
+
+### 4. Top six products by revenue
+![Top six products by revenue](Charts/04_top_6_products_by_revenue.png)
+
+### 5. Revenue by product category
+![Revenue by product category](Charts/05_revenue_by_product_category.png)
+
+### 6. Actual revenue versus annual sales targets
+![Actual revenue versus annual sales targets](Charts/06_actual_revenue_vs_annual_targets.png)
+
+### 7. Discount rate versus profit margin
+![Discount rate versus profit margin](Charts/07_discount_rate_vs_profit_margin.png)
+
+### 8. Top ten customers by revenue
+![Top ten customers by revenue](Charts/08_top_10_customers_by_revenue.png)
+
+</details>
 
 ## Run the notebook
 
-Open this folder in Visual Studio Code, select a Python Jupyter kernel, install dependencies with `python -m pip install -r requirements.txt`, then run all notebook cells. The notebook expects the Data folder beside it.
+Open this project folder in Visual Studio Code, select a Python Jupyter kernel, install dependencies with `python -m pip install -r requirements.txt`, and run the notebook from top to bottom. Keep the `Data` folder beside the notebook so its relative CSV paths resolve correctly.
 
 ## Interpretation and limitations
 
