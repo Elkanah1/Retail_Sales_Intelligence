@@ -1,0 +1,81 @@
+CustomerID,CustomerName,Segment,CustomerCity
+C001,Customer 001,Consumer,Nakuru
+C002,Customer 002,Small Business,Kisumu
+C003,Customer 003,Small Business,Eldoret
+C004,Customer 004,Consumer,Nakuru
+C005,Customer 005,Consumer,Nairobi
+C006,Customer 006,Small Business,Eldoret
+C007,Customer 007,Corporate,Nakuru
+C008,Customer 008,Corporate,Nakuru
+C009,Customer 009,Small Business,Nairobi
+C010,Customer 010,Corporate,Kisumu
+C011,Customer 011,Small Business,Mombasa
+C012,Customer 012,Consumer,Eldoret
+C013,Customer 013,Corporate,Nakuru
+C014,Customer 014,Small Business,Eldoret
+C015,Customer 015,Small Business,Kisumu
+C016,Customer 016,Small Business,Mombasa
+C017,Customer 017,Consumer,Kisumu
+C018,Customer 018,Corporate,Nairobi
+C019,Customer 019,Corporate,Eldoret
+C020,Customer 020,Consumer,Nakuru
+C021,Customer 021,Consumer,Nakuru
+C022,Customer 022,Corporate,Mombasa
+C023,Customer 023,Consumer,Eldoret
+C024,Customer 024,Small Business,Eldoret
+C025,Customer 025,Corporate,Nakuru
+C026,Customer 026,Corporate,Nairobi
+C027,Customer 027,Small Business,Kisumu
+C028,Customer 028,Small Business,Nairobi
+C029,Customer 029,Small Business,Nairobi
+C030,Customer 030,Corporate,Nakuru
+C031,Customer 031,Corporate,Nakuru
+C032,Customer 032,Small Business,Eldoret
+C033,Customer 033,Small Business,Mombasa
+C034,Customer 034,Corporate,Mombasa
+C035,Customer 035,Consumer,Kisumu
+C036,Customer 036,Corporate,Nairobi
+C037,Customer 037,Small Business,Nairobi
+C038,Customer 038,Corporate,Kisumu
+C039,Customer 039,Consumer,Mombasa
+C040,Customer 040,Small Business,Nakuru
+C041,Customer 041,Corporate,Kisumu
+C042,Customer 042,Consumer,Eldoret
+C043,Customer 043,Small Business,Nakuru
+C044,Customer 044,Consumer,Mombasa
+C045,Customer 045,Corporate,Eldoret
+C046,Customer 046,Small Business,Eldoret
+C047,Customer 047,Corporate,Mombasa
+C048,Customer 048,Corporate,Mombasa
+C049,Customer 049,Consumer,Nakuru
+C050,Customer 050,Small Business,Nairobi
+C051,Customer 051,Corporate,Nairobi
+C052,Customer 052,Corporate,Nairobi
+C053,Customer 053,Corporate,Nakuru
+C054,Customer 054,Corporate,Nakuru
+C055,Customer 055,Small Business,Nakuru
+C056,Customer 056,Consumer,Nakuru
+C057,Customer 057,Small Business,Kisumu
+C058,Customer 058,Small Business,Kisumu
+C059,Customer 059,Consumer,Nairobi
+C060,Customer 060,Consumer,Nairobi
+C061,Customer 061,Small Business,Nakuru
+C062,Customer 062,Small Business,Kisumu
+C063,Customer 063,Corporate,Kisumu
+C064,Customer 064,Consumer,Nakuru
+C065,Customer 065,Small Business,Nakuru
+C066,Customer 066,Small Business,Kisumu
+C067,Customer 067,Consumer,Kisumu
+C068,Customer 068,Corporate,Mombasa
+C069,Customer 069,Small Business,Nairobi
+C070,Customer 070,Small Business,Kisumu
+C071,Customer 071,Corporate,Mombasa
+C072,Customer 072,Consumer,Kisumu
+C073,Customer 073,Corporate,Eldoret
+C074,Customer 074,Consumer,Mombasa
+C075,Customer 075,Corporate,Nairobi
+C076,Customer 076,Corporate,Mombasa
+C077,Customer 077,Corporate,Mombasa
+C078,Customer 078,Small Business,Nakuru
+C079,Customer 079,Consumer,Kisumu
+C080,Customer 080,Small Business,Nakuru

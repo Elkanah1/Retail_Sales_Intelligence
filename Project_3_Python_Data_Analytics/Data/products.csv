@@ -1,0 +1,11 @@
+ProductID,ProductName,Category,UnitPrice,UnitCost
+P001,Laptop,Electronics,850,620
+P002,Wireless Mouse,Electronics,25,9
+P003,Monitor,Electronics,220,145
+P004,Office Chair,Furniture,180,105
+P005,Desk,Furniture,320,205
+P006,Notebook Pack,Stationery,12,4
+P007,Printer,Electronics,190,125
+P008,Desk Lamp,Furniture,35,18
+P009,Pen Set,Stationery,8,2.5
+P010,Filing Cabinet,Furniture,150,92
